@@ -1,50 +1,48 @@
-# Open Prestige
+# OpenPrestige (1.21.11)
 
-This repository builds the fully offline OpenPrestige CLI with its payload embedded in the native library. The graphical launcher and runtime downloads are maintained in the separate Prestige repository. See [injector build instructions](injector/README.md).
-
-A fully deobfuscated, IntelliJ-ready, runnable open sourced version of the Prestige client for Fabric 1.21.11.
+Free PrestigeClient for anyone who thinks this thing is overpriced.  
+*PrestigeClient miễn phí cho những ai thấy client này thực sự bị hét giá quá cao.*
 
 ---
-- we will work on removing the param obf and also renaming vars in the coming days. stay tuned!
-- if vikas wants to pay me to remove this, make ticket in discord and we can negotiate.
 
-<p align="center">
-  <img src="docs/img/deobf-bird.png" width="260" alt="Deobf?">
-  <img src="docs/img/deobf-portrait.webp" width="260" alt="DEOBF?">
-</p>
+## English
 
-<p align="center">
-  <img src="docs/img/clickgui.png" width="720" alt="ClickGUI">
-</p>
+### Build
+Requires **JDK 21+**.
 
-Cracked by Skid Solutions.
-Join the Discord: https://discord.gg/x2FJyGrDNg
+- Windows:
+  ```cmd
+  .\gradlew.bat build -x test
+  ```
+- Linux / macOS:
+  ```bash
+  ./gradlew build -x test
+  ```
 
-## Why?
-zPrestige couldnt give a fuck it seems about his client. AI slop all over, no time nor thought it seems goes into testing if things actually work. banned in 2 games with the most popular CAS config on mcpvp with countless modules flagging grim on actest.
-vikas please also, improve your prot. i shouldnt be able to get all the files for your shitty client running a **single** 200 line python file. :sob: 
+Output jar: `build/libs/prestige-1.0.jar`
 
-## Run
+### Usage
+- Put the jar into `.minecraft/mods/` (requires Fabric Loader `>=0.16.0` on Minecraft 1.21.11).
+- **ClickGUI**: `RIGHT SHIFT`
 
-```
-run.bat
-```
+---
 
-`run.bat` starts the dev client (offline) and writes everything to `logs\run_<time>.log`
-(plus a copy of `latest.log` and any crash report). Open the ClickGUI with the menu key (default `RIGHT SHIFT`).
+## Tiếng Việt
 
-Open in IntelliJ: File > Open > this folder (`build.gradle`), "Open as Project", Gradle JVM = JDK 21,
-then use the generated **Minecraft Client** run configuration.
+### Cách build
+Yêu cầu **Java 21 trở lên**.
 
-Build a self-contained mod jar (imgui-java + natives and ClassTransform are bundled):
+- Windows:
+  ```cmd
+  .\gradlew.bat build -x test
+  ```
+- Linux / macOS:
+  ```bash
+  ./gradlew build -x test
+  ```
 
-```
-gradlew build
-```
+File sau khi build: `build/libs/prestige-1.0.jar`
 
-## Credits
-
-- **technix**: sourcing / Frida scripts
-- **stutheguyy**: fixing
-- **bynbang / nitrogenoliquido**: ZKM transformers
-- **dario**: AI models
+### Cách dùng
+- Thả file jar vào thư mục `.minecraft/mods/` (cần Fabric Loader `>=0.16.0` trên Minecraft 1.21.11).
+- **Mở ClickGUI**: Nhấn phím `RIGHT SHIFT` (Shift phải).
